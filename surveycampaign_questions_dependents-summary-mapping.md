@@ -1,10 +1,10 @@
 * QID 482: Where
 * QID 481: Who
-* QID 525: Who else?
-* QID 526: Who else?
-* QID 590: Who else?
-* QID 591: Who else?
-* QID 592: Who else?
+* QID 525: Ignore (per Alberto in April 13 email)
+* QID 526: Ignore (per Alberto in April 13 email)
+* QID 590: Who else - combine with responses to 481 (per Alberto in April 13 email)
+* QID 591: Ignore (per Alberto in April 13 email)
+* QID 592: Ignore (per Alberto in April 13 email)
 * QID 483: What (top level)
 * QID 537: What (second level of Getting to know a job seeker.)
 * QID 538: What (second level of Finding, securing jobs.)
