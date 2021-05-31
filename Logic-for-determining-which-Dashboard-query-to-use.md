@@ -13,5 +13,6 @@ _This discussion was originally from #24._
     - Add `AND date_submitted >= DATE_SUB(NOW(), INTERVAL 1 YEAR)` to WHERE.
     - Add `GROUP BY MONTH(date_submitted);` to end of query.
 Else If ("Timeframe" = quarterly), then
-  - Use same queries as for "monthly", with changes:
-    - Do not add `AND date_submitted >= DATE_SUB(NOW(), INTERVAL 1 YEAR)` to WHERE.
+  - Use same queries as for "up-to-date", with changes:
+    - Add `QUARTER(date_submitted),` to SELECT.
+    - Add `GROUP BY QUARTER(date_submitted);` to end of query.
