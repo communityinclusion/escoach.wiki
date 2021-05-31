@@ -8,11 +8,11 @@ _This discussion was originally from #24._
       - Else If ("Where" = "Anyplace"), then display "Where summary" (similar to #17).
         - Else display "Selected activities" (similar to #19). 
 - Else If ("Timeframe" = monthly), then
-  - Use same queries as "up-to-date" with changes: 
+  - Use same queries as "up-to-date" with changes (similar to #20): 
     - Add `MONTH(date_submitted),` to SELECT.
     - Add `AND date_submitted >= DATE_SUB(NOW(), INTERVAL 1 YEAR)` to WHERE.
     - Add `GROUP BY MONTH(date_submitted);` to end of query.
 Else If ("Timeframe" = quarterly), then
-  - Use same queries as for "up-to-date", with changes:
+  - Use same queries as for "up-to-date", with changes (similar to #20): 
     - Add `QUARTER(date_submitted),` to SELECT.
     - Add `GROUP BY QUARTER(date_submitted);` to end of query.
