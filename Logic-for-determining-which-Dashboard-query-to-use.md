@@ -3,7 +3,7 @@ Logic for determining which query to use.
 _This discussion was originally from #24._
 
 - If ("Timeframe" = up-to-date), then
-  - If (("What" = null) AND ("Who" = null) ~AND (Where = null)~), then display "What summary" (similar to #8).
+  - If (("Who" = null) AND ("Where" = null)), then display "What summary" (similar to #8). _This is regardless of what the value of "What" is._
     - Else If (("Who" = "Any interactions") AND (Where = null)), then display "Who summary" (similar to #11).
       - Else If (("Who" = null) AND ("Where" = "Anyplace")), then display "Where summary" (similar to #17).
         - Else display "Selected activities" (similar to #19).
